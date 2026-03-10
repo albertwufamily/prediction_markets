@@ -1,0 +1,10 @@
+# Data paths and ingestion settings
+
+raw_data_dir: "data/raw"
+processed_data_dir: "data/processed"
+interim_data_dir: "data/interim"
+
+# Source configuration (example)
+# source:
+#   name: "polymarket"
+#   api_key: "YOUR_API_KEY_HERE"

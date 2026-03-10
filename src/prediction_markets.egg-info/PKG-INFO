@@ -1,0 +1,32 @@
+Metadata-Version: 2.4
+Name: prediction-markets
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: pandas>=3.0.1
+Requires-Dist: requests>=2.32.5
+
+# Prediction Markets Quant Research
+
+A lightweight starter repo for quant research on prediction markets.
+
+## Getting Started
+
+```bash
+uv pip install -e .
+```
+
+Then in your notebooks or scripts:
+
+```python
+from pmquant.data.loaders import load_market_data
+```
+
+## Recommended Project Structure
+
+- `configs/` — YAML configs for data + backtests
+- `data/` — raw / processed / interim market data
+- `notebooks/` — research notebooks
+- `src/pmquant/` — your Python package
+- `tests/` — unit tests

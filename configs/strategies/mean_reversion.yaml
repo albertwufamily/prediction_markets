@@ -1,0 +1,8 @@
+# Mean reversion strategy parameters
+
+name: "mean_reversion"
+
+parameters:
+  lookback: 20
+  entry_threshold: 0.0
+  exit_threshold: 0.0
